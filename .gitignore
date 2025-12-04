@@ -1,3 +1,4 @@
 # Ignore large model checkpoints
 outputs/**/*.pth
 outputs/**/*.pt
+outputs/
